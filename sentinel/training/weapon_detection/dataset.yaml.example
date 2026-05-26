@@ -1,0 +1,21 @@
+# Weapon Detection Dataset
+# Copy to dataset.yaml and update paths
+#
+# Directory layout:
+# datasets/weapon/
+#   images/train, images/val
+#   labels/train, labels/val  (YOLO format)
+
+path: ../datasets/weapon
+train: images/train
+val: images/val
+
+names:
+  0: gun
+  1: pistol
+  2: rifle
+  3: knife
+
+# Recommended sources (see docs/DATASETS.md):
+# - Roboflow: Weapon Detection, Knife Detection
+# - Custom CCTV crops + Roboflow merge

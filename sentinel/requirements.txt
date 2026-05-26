@@ -1,0 +1,14 @@
+# SENTINEL Modular AI - Raspberry Pi optimized
+ultralytics>=8.0.0
+opencv-python-headless>=4.8.0  # required for sentinel_production recording
+numpy>=1.24.0
+Pillow>=10.0.0
+PyYAML>=6.0
+requests>=2.31.0
+
+# Optional: pose-based fight detection fallback
+# mediapipe>=0.10.0
+
+# Training only (install on PC, not Pi)
+# roboflow
+# labelImg

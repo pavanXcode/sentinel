@@ -1,0 +1,11 @@
+path: ../datasets/suspicious_activity
+train: images/train
+val: images/val
+
+names:
+  0: person_running
+  1: person_loitering
+  2: intrusion_zone
+  3: unusual_pose
+
+# Also use inference/suspicious_detector.py temporal logic (no extra GPU)

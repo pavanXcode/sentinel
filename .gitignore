@@ -1,0 +1,17 @@
+# SENTINEL
+*.pt
+*.onnx
+*.engine
+runs/
+__pycache__/
+*.pyc
+.env
+logs/
+sentinel_recordings/
+*.mp4
+dataset.yaml
+!dataset.yaml.example
+sentinel_config.yaml
+config_local.py
+**/secrets.h
+!**/secrets.h.example

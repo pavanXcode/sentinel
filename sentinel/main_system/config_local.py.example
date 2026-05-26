@@ -1,0 +1,40 @@
+# Copy to config_local.py (gitignored) on the Raspberry Pi.
+
+ESP32_IP = "10.195.216.139"
+
+# YOLO weights (person detector)
+YOLO_MODEL_PATH = "/home/pi/yolov8n.pt"
+
+# Optional: copy person model for modular tracking
+# SENTINEL_MODELS_PERSON = "/home/pi/sentinel/models/person/yolov8n.pt"
+
+# WiFi not used on Pi for ESP — ESP uses secrets.h
+
+# Alerts (optional)
+BUZZER_PIN = 17          # GPIO17, set None to disable
+BUZZER_ACTIVE_HIGH = True
+
+TELEGRAM_BOT_TOKEN = ""
+TELEGRAM_CHAT_ID = ""
+
+# Modular AI (set True as you train each module)
+ENABLE_MODULAR_AI = True
+ENABLE_RUNNING = True
+ENABLE_LOITERING = True
+ENABLE_CROWD = False
+ENABLE_HUMAN_TRACKING = True
+MAX_PIPELINE_TIER = 1
+
+# Recording when suspicious person detected during servo sweep
+RECORDINGS_DIR = "/home/pi/sentinel_recordings"
+RECORD_FPS = 10
+RECORD_MAX_SECONDS = 120
+RECORD_WIDTH = 640
+RECORD_HEIGHT = 480
+# False = only record on suspicious activity (running, loitering, etc.)
+RECORD_ON_PERSON_ONLY = False
+
+# Live video on ESP32 TFT (seconds between JPEG updates)
+DISPLAY_INTERVAL_SEC = 0.35
+DISPLAY_INTERVAL_LIVE_SEC = 0.10   # faster while recording / tracking on TFT
+STREAM_ON_PERSON = True            # show live feed as soon as person detected

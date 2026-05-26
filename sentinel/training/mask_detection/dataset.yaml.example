@@ -1,0 +1,10 @@
+path: ../datasets/masked_face
+train: images/train
+val: images/val
+
+names:
+  0: masked_face
+  1: balaclava
+  2: partial_mask
+
+# Combine: Kaggle Masked Face, custom CCTV, Roboflow "Face Mask" inverted labels
