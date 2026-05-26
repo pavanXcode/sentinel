@@ -1,0 +1,39 @@
+# Copy to sentinel_config.yaml on Pi (optional loader — extend config.py to read this)
+
+enabled_modules:
+  weapon: false
+  fight: false
+  fire: false
+  mask: false
+  suspicious: false
+  crowd: false
+  running: false
+  loitering: false
+  following: false
+  human_tracking: false
+
+pipeline:
+  max_tier: 2
+  advanced_trigger: conditional
+  advanced_min_people: 2
+
+behavior:
+  crowd_min_people: 3
+  run_speed_threshold: 100.0
+  loiter_time_seconds: 25.0
+  loiter_max_speed: 18.0
+
+inference:
+  imgsz: 160
+  device: cpu
+  run_fire_always: true
+  weapon_cooldown: 0.5
+  fight_cooldown: 0.4
+  fire_cooldown: 1.0
+
+confidence:
+  weapon: 0.55
+  fight: 0.50
+  fire: 0.60
+  mask: 0.50
+  suspicious: 0.45

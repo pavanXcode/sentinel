@@ -1,0 +1,9 @@
+path: ../datasets/fire_smoke
+train: images/train
+val: images/val
+
+names:
+  0: fire
+  1: smoke
+
+# Datasets: D-Fire, FLAME, Fire-Smoke-YOLO (Roboflow), BoWFire

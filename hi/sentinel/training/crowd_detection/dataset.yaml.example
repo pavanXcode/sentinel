@@ -1,0 +1,8 @@
+# Optional — crowd module works without this (tracking-based)
+path: ../datasets/crowd
+train: images/train
+val: images/val
+
+names:
+  0: dense_crowd
+  1: unusual_gathering

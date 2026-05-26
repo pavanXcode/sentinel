@@ -1,0 +1,12 @@
+path: ../datasets/fight
+train: images/train
+val: images/val
+
+names:
+  0: fight
+  1: punch
+  2: kick
+  3: aggressive_stance
+
+# Datasets: RWF-2000, Hockey Fight, CCTV fight clips (Roboflow)
+# For pose path: use yolov8n-pose.pt + pose_train.py

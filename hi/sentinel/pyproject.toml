@@ -1,0 +1,9 @@
+[project]
+name = "sentinel-ai"
+version = "0.1.0"
+description = "Modular AI detection for SENTINEL surveillance"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sentinel*"]
